@@ -12,3 +12,6 @@ target/
 .classpath
 .factorypath
 .sts4-cache/
+
+# instruções locais de IA
+CLAUDE.md
