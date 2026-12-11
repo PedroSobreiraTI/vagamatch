@@ -112,7 +112,7 @@ Testes: `./mvnw -B verify` (não precisa de banco, broker nem chave).
 |---|---|---|
 | `GEMINI_API_KEY` | — | Chave da Gemini API (obrigatória pra análise) |
 | `GEMINI_MODEL` | `gemini-3.5-flash` | Modelo principal |
-| `GEMINI_FALLBACK_MODELS` | `gemini-3.5-flash-lite,gemini-2.5-flash` | Modelos tentados quando o principal responde 503 |
+| `GEMINI_FALLBACK_MODELS` | `gemini-3.5-flash-lite,gemini-3.6-flash` | Modelos tentados quando o principal responde 503 |
 | `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST` | `vagamatch` / `localhost` | PostgreSQL |
 | `RABBIT_USER`, `RABBIT_PASSWORD`, `RABBIT_HOST` | `vagamatch` / `localhost` | RabbitMQ |
 
